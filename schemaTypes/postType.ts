@@ -35,6 +35,11 @@ export const postType = defineType({
     }),
     defineField({
       name: 'tags',
+      type: 'array',
+      of: [{type: 'string'}],
+    }),
+    defineField({
+      name: 'excerpt',
       type: 'string',
     })
   ],
